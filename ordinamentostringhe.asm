@@ -171,7 +171,5 @@ last_print:
 	addi sp, sp, 12
 	ret
 	j exit
-exit: 	
-	li a7,10
-	ecall
+
 	
